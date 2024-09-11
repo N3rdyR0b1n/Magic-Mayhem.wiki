@@ -8,4 +8,4 @@
 * Arcana
 * Shadow
 
-Go back
+Go [ back](https://github.com/N3rdyR0b1n/Magic-Mayhem/wiki)
