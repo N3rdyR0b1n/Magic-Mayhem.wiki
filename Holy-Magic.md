@@ -2,7 +2,7 @@ Holy magic is a spellschool that focusses around immense supportive and offensiv
 
 The spells:
 
-1. [https://github.com/N3rdyR0b1n/Magic-Mayhem/wiki/Spell-:-Heal](Heal)
+1. (Heal)[https://github.com/N3rdyR0b1n/Magic-Mayhem/wiki/Spell-:-Heal]
 
 2. Healing Circle
 
